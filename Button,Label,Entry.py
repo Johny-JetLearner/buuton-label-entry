@@ -1,0 +1,10 @@
+from tkinter import*
+window=Tk()
+window.geometry("300x300")
+label=Label(window,text="Leo is the GOAT")
+label.place(x=44,y=100)
+entry=Entry(window)
+entry.place(x=44,y=77)
+button=Button(window,text="Click here")
+button.place(x=44,y=150)
+window.mainloop()
